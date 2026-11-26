@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Tasca 3 - Exercici 5 · Etiquetes d'estil i format</title>
+    <style>
+        body {
+            font-family: Georgia, serif;
+            background-color: #f5f5f5;
+            margin: 40px;
+            line-height: 1.6;
+        }
+        h1 {
+            text-align: center;
+            color: #1a1a1a;
+            border-bottom: 3px solid #333;
+            padding-bottom: 15px;
+        }
+        .seccio {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+        }
+        .etiqueta {
+            font-family: Consolas, monospace;
+            background-color: #e8f0fe;
+            color: #1a73e8;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.95em;
+        }
+        .exemple {
+            margin: 12px 0 5px 0;
+            padding: 12px 18px;
+            background-color: #fafafa;
+            border-left: 5px solid #4CAF50;
+        }
+        .descripcio {
+            font-size: 0.9em;
+            color: #555;
+            margin-top: 6px;
+        }
+        hr.separador {
+            border: none;
+            height: 2px;
+            background: linear-gradient(to right, transparent, #999, transparent);
+            margin: 40px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Demostració d’etiquetes d’estil i format<br />
+        <small style="font-size:0.55em; font-weight:normal;">Frase utilitzada: «Això és una web»</small>
+    </h1>
+
+    <p style="text-align:center; font-size:1.1em; color:#444;">
+        Aquesta pàgina mostra una vegada per a cada etiqueta el text <strong>«Això és una web»</strong> 
+        amb diferents estils de format, tipus de lletra i presentació.
+    </p>
+
+    <!-- ==================== CAPÇALERES ==================== -->
+    <div class="seccio">
+        <h2>1. Capçaleres (&lt;h1&gt; a &lt;h6&gt;)</h2>
+
+        <div class="exemple">
+            <h1>Això és una web</h1>
+            <p class="descripcio"><span class="etiqueta">&lt;h1&gt;</span> — Capçalera de nivell 1 (la més important)</p>
+        </div>
+
+        <div class="exemple">
+            <h2>Això és una web</h2>
+            <p class="descripcio"><span class="etiqueta">&lt;h2&gt;</span> — Capçalera de nivell 2</p>
+        </div>
+
+        <div class="exemple">
+            <h3>Això és una web</h3>
+            <p class="descripcio"><span class="etiqueta">&lt;h3&gt;</span> — Capçalera de nivell 3</p>
+        </div>
+
+        <div class="exemple">
+            <h4>Això és una web</h4>
+            <p class="descripcio"><span class="etiqueta">&lt;h4&gt;</span> — Capçalera de nivell 4</p>
+        </div>
+
+        <div class="exemple">
+            <h5>Això és una web</h5>
+            <p class="descripcio"><span class="etiqueta">&lt;h5&gt;</span> — Capçalera de nivell 5</p>
+        </div>
+
+        <div class="exemple">
+            <h6>Això és una web</h6>
+            <p class="descripcio"><span class="etiqueta">&lt;h6&gt;</span> — Capçalera de nivell 6 (la més petita)</p>
+        </div>
+    </div>
+
+    <!-- ==================== TEXT ENFÀTIC ==================== -->
+    <div class="seccio">
+        <h2>2. Text emfàtic i de format</h2>
+
+        <div class="exemple">
+            <b>Això és una web</b>
+            <p class="descripcio"><span class="etiqueta">&lt;b&gt;</span> — Negreta (bold)</p>
+        </div>
+
+        <div class="exemple">
+            <strong>Això és una web</strong>
+            <p class="descripcio"><span class="etiqueta">&lt;strong&gt;</span> — Importància forta (semàntic)</p>
+        </div>
+
+        <div class="exemple">
+            <i>Això és una web</i>
+            <p class="descripcio"><span class="etiqueta">&lt;i&gt;</span> — Cursiva (italic)</p>
+        </div>
+
+        <div class="exemple">
+            <em>Això és una web</em>
+            <p class="descripcio"><span class="etiqueta">&lt;em&gt;</span> — Èmfasi (semàntic)</p>
+        </div>
+
+        <div class="exemple">
+            <u>Això és una web</u>
+            <p class="descripcio"><span class="etiqueta">&lt;u&gt;</span> — Subratllat</p>
+        </div>
+
+        <div class="exemple">
+            <s>Això és una web</s>
+            <p class="descripcio"><span class="etiqueta">&lt;s&gt;</span> — Text ratllat (strikethrough)</p>
+        </div>
+
+        <div class="exemple">
+            <strike>Això és una web</strike>
+            <p class="descripcio"><span class="etiqueta">&lt;strike&gt;</span> — Text ratllat (antiga)</p>
+        </div>
+
+        <div class="exemple">
+            <del>Això és una web</del>
+            <p class="descripcio"><span class="etiqueta">&lt;del&gt;</span> — Text eliminat</p>
+        </div>
+
+        <div class="exemple">
+            <ins>Això és una web</ins>
+            <p class="descripcio"><span class="etiqueta">&lt;ins&gt;</span> — Text inserit</p>
+        </div>
+
+        <div class="exemple">
+            <big>Això és una web</big>
+            <p class="descripcio"><span class="etiqueta">&lt;big&gt;</span> — Text més gran</p>
+        </div>
+
+        <div class="exemple">
+            <small>Això és una web</small>
+            <p class="descripcio"><span class="etiqueta">&lt;small&gt;</span> — Text més petit</p>
+        </div>
+    </div>
+
+    <!-- ==================== SUPERÍNDIC I SUBÍNDEX ==================== -->
+    <div class="seccio">
+        <h2>3. Superíndex i subíndex</h2>
+
+        <div class="exemple">
+            Això és una web<sup>2</sup>
+            <p class="descripcio"><span class="etiqueta">&lt;sup&gt;</span> — Superíndex</p>
+        </div>
+
+        <div class="exemple">
+            Això és una web<sub>2</sub>
+            <p class="descripcio"><span class="etiqueta">&lt;sub&gt;</span> — Subíndex</p>
+        </div>
+    </div>
+
+    <!-- ==================== CODI I TECNOLÒGIC ==================== -->
+    <div class="seccio">
+        <h2>4. Etiquetes de codi i text tècnic</h2>
+
+        <div class="exemple">
+            <code>Això és una web</code>
+            <p class="descripcio"><span class="etiqueta">&lt;code&gt;</span> — Fragment de codi</p>
+        </div>
+
+        <div class="exemple">
+            <kbd>Això és una web</kbd>
+            <p class="descripcio"><span class="etiqueta">&lt;kbd&gt;</span> — Entrada de teclat</p>
+        </div>
+
+        <div class="exemple">
+            <samp>Això és una web</samp>
+            <p class="descripcio"><span class="etiqueta">&lt;samp&gt;</span> — Mostra de sortida</p>
+        </div>
+
+        <div class="exemple">
+            <tt>Això és una web</tt>
+            <p class="descripcio"><span class="etiqueta">&lt;tt&gt;</span> — Tipus teletip (monoespaiat)</p>
+        </div>
+
+        <div class="exemple">
+            <var>Això és una web</var>
+            <p class="descripcio"><span class="etiqueta">&lt;var&gt;</span> — Variable</p>
+        </div>
+
+        <div class="exemple">
+            <pre>Això és una web
+    (text preformatat
+     amb espais respectats)</pre>
+            <p class="descripcio"><span class="etiqueta">&lt;pre&gt;</span> — Text preformatat</p>
+        </div>
+    </div>
+
+    <!-- ==================== CITACIONS I DEFINICIONS ==================== -->
+    <div class="seccio">
+        <h2>5. Citacions, definicions i adreces</h2>
+
+        <div class="exemple">
+            <blockquote>Això és una web</blockquote>
+            <p class="descripcio"><span class="etiqueta">&lt;blockquote&gt;</span> — Citació llarga</p>
+        </div>
+
+        <div class="exemple">
+            <q>Això és una web</q>
+            <p class="descripcio"><span class="etiqueta">&lt;q&gt;</span> — Citació curta (entre cometes)</p>
+        </div>
+
+        <div class="exemple">
+            <cite>Això és una web</cite>
+            <p class="descripcio"><span class="etiqueta">&lt;cite&gt;</span> — Títol d’obra o citació</p>
+        </div>
+
+        <div class="exemple">
+            <dfn>Això és una web</dfn>
+            <p class="descripcio"><span class="etiqueta">&lt;dfn&gt;</span> — Definició de terme</p>
+        </div>
+
+        <div class="exemple">
+            <abbr title="Això és una web">AEU</abbr>
+            <p class="descripcio"><span class="etiqueta">&lt;abbr&gt;</span> — Abreviació</p>
+        </div>
+
+        <div class="exemple">
+            <acronym title="Això és una web">AEU</acronym>
+            <p class="descripcio"><span class="etiqueta">&lt;acronym&gt;</span> — Acrònim (antiga)</p>
+        </div>
+
+        <div class="exemple">
+            <address>Això és una web</address>
+            <p class="descripcio"><span class="etiqueta">&lt;address&gt;</span> — Informació de contacte</p>
+        </div>
+    </div>
+
+    <!-- ==================== ALTRES ETIQUETES ==================== -->
+    <div class="seccio">
+        <h2>6. Altres etiquetes i atributs clàssics</h2>
+
+        <div class="exemple">
+            <center>Això és una web</center>
+            <p class="descripcio"><span class="etiqueta">&lt;center&gt;</span> — Centrat (antiga)</p>
+        </div>
+
+        <div class="exemple">
+            <font color="red" size="5" face="Arial">Això és una web</font>
+            <p class="descripcio"><span class="etiqueta">&lt;font&gt;</span> — Color, mida i tipus de lletra (antiga)</p>
+        </div>
+
+        <div class="exemple">
+            <bdo dir="rtl">Això és una web</bdo>
+            <p class="descripcio"><span class="etiqueta">&lt;bdo dir="rtl"&gt;</span> — Direcció del text (dreta a esquerra)</p>
+        </div>
+
+        <div class="exemple" style="background-color:#fff3cd;">
+            <p align="center" style="color:#856404;">Això és una web</p>
+            <p class="descripcio"><span class="etiqueta">align="center"</span> + color de text</p>
+        </div>
+
+        <div class="exemple" style="background-color:#d4edda;">
+            <p style="color:green; font-size:22px; font-family:Verdana;">Això és una web</p>
+            <p class="descripcio">Estil modern amb CSS inline</p>
+        </div>
+    </div>
+
+    <!-- ==================== SEPARADORS ==================== -->
+    <div class="seccio">
+        <h2>7. Separadors i salts de línia</h2>
+
+        <div class="exemple">
+            Això és una web<br />
+            Això és una web<br />
+            Això és una web
+            <p class="descripcio"><span class="etiqueta">&lt;br /&gt;</span> — Salt de línia</p>
+        </div>
+
+        <div class="exemple">
+            Això és una web
+            <hr />
+            Això és una web
+            <p class="descripcio"><span class="etiqueta">&lt;hr /&gt;</span> — Línia horitzontal</p>
+        </div>
+    </div>
+
+    <hr class="separador" />
+
+
+</body>
+</html>

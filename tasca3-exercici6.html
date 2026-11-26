@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Tasca 3 - Exercici 6 · Taula A. Estructura</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 20px;
+            background-color: #ffffff;
+        }
+        h1 {
+            font-size: 28px;
+            margin: 0 0 8px 0;
+            font-weight: bold;
+        }
+        .menu {
+            margin-bottom: 16px;
+            font-size: 16px;
+            line-height: 1.45;
+        }
+        .menu a {
+            color: #0000EE;
+            text-decoration: underline;
+        }
+        .titol-taula {
+            font-size: 15px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        table {
+            border-collapse: collapse;
+        }
+        td {
+            border: 1px solid #000000;
+            text-align: center;
+            vertical-align: middle;
+            font-weight: bold;
+            font-size: 15px;
+            padding: 6px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Menú</h1>
+
+    <div class="menu">
+        <ol style="margin:0; padding-left: 22px;">
+            <li><a href="#">Taula A. Estructura</a></li>
+            <li><a href="#">Taula B. Resultat</a></li>
+            <li><a href="#">Objecte insertat</a></li>
+        </ol>
+    </div>
+
+    <div class="titol-taula">Taula A. Estructura</div>
+
+    <table style="width: 900px; height: 420px;">
+        <!-- Fila 1: Blau (rowspan) + Vermell -->
+        <tr>
+            <td rowspan="3" style="background-color:#0000FF; color:white; width:230px;">
+                Aquí va el formulari
+            </td>
+            <td colspan="2" style="background-color:#FF0000; color:white; height:55px;">
+                Aquí provar alguns estils de lletres
+            </td>
+        </tr>
+
+        <!-- Fila 2: Gris -->
+        <tr>
+            <td colspan="2" style="background-color:#808080; color:white; height:45px;">
+                Aquí provar tots els tipus d'enllaços
+            </td>
+        </tr>
+
+        <!-- Fila 3: Rosa + Verd -->
+        <tr>
+            <td style="background-color:#FF00AA; color:white; width:335px; height:130px; vertical-align:top; padding-top:15px;">
+                Exemple de listes ordenades
+            </td>
+            <td style="background-color:#00FF00; width:335px; vertical-align:bottom; padding-bottom:10px;">
+                Exemple de listes desordenades
+            </td>
+        </tr>
+
+        <!-- Fila 4: Groc + Lila -->
+        <tr>
+            <td style="background-color:#FFFF00; height:90px;">
+                Inserirem un altre taula
+            </td>
+            <td colspan="2" style="background-color:#4B0082; color:white;">
+                Inserirem una imatge
+            </td>
+        </tr>
+
+        <!-- Fila 5: Gris clar inferior -->
+        <tr>
+            <td colspan="3" style="background-color:#A9A9A9; height:42px;">
+                Aquí hi anirà el codi font
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
